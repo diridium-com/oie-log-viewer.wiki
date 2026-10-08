@@ -6,7 +6,7 @@ OIE Log Viewer lets administrators view, page through, search and download the e
 
 Reading an engine's log usually means a shell or remote desktop on the host, and handing that out to everyone who troubleshoots channels. The log viewer puts the logs behind two permissions of their own instead, and the engine records every request in its event log.
 
-<img src="images/1.png" alt="The Swing viewer: the file list, a page of mirth.log with search matches highlighted, and the search results by file" width="800">
+<img src="images/1.png" alt="The Swing viewer: the file list, a page of mirth.log.8.zip with the search match highlighted, and the search results by file" width="800">
 
 ## Key Features
 
@@ -33,7 +33,7 @@ Reading an engine's log usually means a shell or remote desktop on the host, and
 | Swing Administrator | **Other** task pane, **View Log Files** |
 | Web administrator | **Log Files**, under **Monitor** |
 
-<img src="images/2.png" alt="The web administrator's Log Files view with a search open" width="800">
+<img src="images/2.png" alt="The web administrator's Log Files view: a page of mirth.log.8.zip with the search match highlighted, and the search results" width="800">
 
 ## License
 
