@@ -20,6 +20,8 @@
 | "Two log searches are already running on the engine ..." or "Four log pages are already being read on the engine ..." | The engine's limit on work at once; try again when one finishes |
 | "This page of ... is more than 1 GiB into the archive's uncompressed content, too far to page to." | Search the archive instead, or download it |
 | "The search can't get past this point within its time limit ..." | A very long line or a pattern that backtracks; try a simpler pattern |
+| "The pattern repeats too many times ..." | Nested repeat counts, such as `{1000}` inside `{1000}`, multiply to more than 100,000; use smaller counts |
+| "Comments mode, (?x), is not supported in log searches." | Remove `(?x)` from the pattern |
 | "The download stopped before the whole file arrived, so nothing was saved. Try again." | The connection dropped, or the active file was cut while it was being downloaded |
 | A file greyed out in the list | The viewer cannot page it (unsupported compression or charset); download it instead |
 | A warning under the file list | Something the engine could not list: an unreadable folder or file, or more than 500 files or folders |

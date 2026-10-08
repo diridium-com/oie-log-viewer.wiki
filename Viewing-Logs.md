@@ -13,7 +13,7 @@ The list on the left shows every log file the engine's log4j configuration write
 
 A page is 1,000 lines, fewer when lines are very long (a page is at most 256 KB). **First page**, **Previous page**, **Next page** and **Last page** move through the file. The status line under the viewer says where the page is, for example "Lines 2,001-3,000 of 11,905 · end of file", and gives the file's charset, size and the engine's time zone.
 
-Line numbers count LF, CRLF and a lone CR each as one line end, the same rule search uses, so a search result's line number is the line the viewer shows. They are given for pages within the first 64 MB of a file; past that, the position is shown in bytes.
+Line numbers count LF, CRLF and a lone CR each as one line end, the same rule search uses, so a search result's line number is the line the viewer shows. An archive is numbered throughout. An uncompressed file is numbered for pages within its first 64 MB; past that, the position is shown in bytes.
 
 ## The Active File Is a Snapshot
 

@@ -8,7 +8,7 @@
 | Match case | Off by default. Case-insensitive search folds accented letters too. |
 | Search in | **All files**, or **This file** (the file on screen) |
 
-Regular expressions here are Java's (`java.util.regex`), not JavaScript's, because the engine runs them. They are matched one line at a time, so `^` and `$` are a line's start and end and a match never spans a line end.
+Regular expressions here are Java's (`java.util.regex`), not JavaScript's, because the engine runs them. They are matched one line at a time, so `^` and `$` are a line's start and end and a match never spans a line end. A pattern whose nested repeat counts multiply to more than 100,000, such as `(?:a{1000}){1000}`, is refused, and so is comments mode, `(?x)`.
 
 ## Counts First, Then Lines
 

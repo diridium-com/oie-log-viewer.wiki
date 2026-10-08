@@ -38,7 +38,7 @@ A: Every request, with its parameters: the file, the position, the search text w
 
 **Q: Does it handle archives that log4j keeps in date folders?**
 
-A: Yes. With a rollover pattern such as `logs/$${date:yyyy-MM}/app-%i.log.gz`, the viewer lists the archives in each folder by their folder and name. It enters only real folders whose names have the pattern's shape, newest first, up to 500 per appender.
+A: Yes. With a rollover pattern such as `logs/$${date:yyyy-MM}/app-%i.log.gz`, the viewer lists the archives in each folder by their folder and name. It enters only real folders whose names have the pattern's shape, newest first, up to 500 at each folder level.
 
 ---
 
