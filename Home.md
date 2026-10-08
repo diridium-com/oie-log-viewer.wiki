@@ -8,6 +8,8 @@ Reading an engine's log usually means a shell or remote desktop on the host, and
 
 <img src="images/1.png" alt="The Swing viewer: the file list, a page of mirth.log.8.zip with the search match highlighted, and the search results by file" width="800">
 
+<img src="images/2.png" alt="The web administrator's Log Files view: a page of mirth.log.8.zip with the search match highlighted, and the search results" width="800">
+
 ## Key Features
 
 - **Finds the logs itself**: from the engine's own log4j configuration, the active `mirth.log` and its rotated `.zip` or `.gz` archives, including archives kept in folders named by date. Newest first. Nobody types a path, and the engine never accepts one from a client.
@@ -32,8 +34,6 @@ Reading an engine's log usually means a shell or remote desktop on the host, and
 |---|---|
 | Swing Administrator | **Other** task pane, **View Log Files** |
 | Web administrator | **Log Files**, under **Monitor** |
-
-<img src="images/2.png" alt="The web administrator's Log Files view: a page of mirth.log.8.zip with the search match highlighted, and the search results" width="800">
 
 ## License
 
