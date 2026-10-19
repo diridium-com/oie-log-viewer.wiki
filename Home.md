@@ -1,6 +1,6 @@
 # OIE Log Viewer
 
-**Version 1.0.0** | **For Open Integration Engine 4.6.0**
+**Version 1.1.0** | **For Open Integration Engine 4.7.0**
 
 OIE Log Viewer lets administrators view, page through, search and download the engine's `mirth.log` and its rotated archives from the Administrator, without OS access to the engine host. It works in both the Swing Administrator and the OIE web administrator, from one engine plugin.
 
@@ -45,10 +45,10 @@ Developed with the moral support of Finnegan the dog.
 
 | Attribute | Value |
 |-----------|-------|
-| Plugin Version | 1.0.0 |
-| OIE Version | 4.6.0 |
-| Java Version | 17 |
-| Web Administrator | Needs the Web Support plugin on the engine |
+| Plugin Version | 1.1.0 |
+| OIE Version | 4.7.0 |
+| Java Version | 17 or 21 |
+| Web Administrator | Needs the Web Support plugin on the engine, in a release for the same OIE version |
 | Maintainer | Diridium Technologies Inc. |
 
 ---

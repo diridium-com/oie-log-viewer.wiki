@@ -2,15 +2,15 @@
 
 ## Open Integration Engine Version
 
-Version 1.0.0 is built for **Open Integration Engine 4.6.0**. The engine loads an extension only on the exact version it was built for, so each OIE release needs a build of its own.
+Version 1.1.0 is built for **Open Integration Engine 4.7.0**. The engine loads an extension only on the exact version it was built for, so each OIE release needs a build of its own. For OIE 4.6.0, use [version 1.0.0](https://github.com/diridium-com/oie-log-viewer/releases/tag/v1.0.0).
 
 ## Java Version
 
-The plugin is built for Java 17.
+The plugin is built for Java 17 and runs on the engine's Java, 17 or 21.
 
 ## Web Administrator (Optional)
 
-The viewer works from the Swing Administrator on its own. For the web administrator, the engine also needs the [Web Support plugin](https://github.com/gibson9583/oie-web-support-plugin), which serves plugin web UIs. Installing the log viewer on an engine without a web administrator is safe: its web files are never loaded.
+The viewer works from the Swing Administrator on its own. For the web administrator, the engine also needs the [Web Support plugin](https://github.com/gibson9583/oie-web-support-plugin), in a release for the same OIE version, which serves plugin web UIs. Installing the log viewer on an engine without a web administrator is safe: its web files are never loaded.
 
 ## Permissions (Optional)
 

@@ -9,7 +9,7 @@
 | The role lacks View Log Files | Grant it (see [Permissions and Auditing](Permissions-and-Auditing)) |
 | The engine was not restarted after installing | Restart the engine |
 | Web administrator only: no Web Support plugin on the engine | Install the [Web Support plugin](https://github.com/gibson9583/oie-web-support-plugin) |
-| The engine is not OIE 4.6.0 | The engine loads the plugin only on the version it was built for |
+| The engine is not OIE 4.7.0 | The engine loads the plugin only on the version it was built for. For 4.6.0, use version 1.0.0 |
 
 ## Messages in the Viewer
 
